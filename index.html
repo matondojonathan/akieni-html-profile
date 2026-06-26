@@ -9,117 +9,168 @@
 
     <meta name="description"
         content="Page de profil de Jonathan Matondo, étudiant en Génie Informatique et apprenant Fullstack à Akieni Academy.">
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
 </head>
 
-<body>
+<body id="top">
 
     <header>
 
         <h1>Jonathan Matondo</h1>
 
         <p>
-            Étudiant en Génie Informatique
-            et apprenant Fullstack à Akieni Academy.
+            Étudiant en Génie Informatique • Junior Fullstack Developer
         </p>
 
         <nav>
-            <a href="#apropos">À propos</a> |
-            <a href="#competences">Compétences</a> |
-            <a href="#objectifs">Objectifs</a> |
-            <a href="#contact">Contact</a>
+            <ul>
+                <li><a href="#hero">Accueil</a></li>
+                <li><a href="#apropos">À propos</a></li>
+                <li><a href="#competences">Compétences</a></li>
+                <li><a href="#parcours">Parcours</a></li>
+                <li><a href="#objectifs">Objectifs</a></li>
+                <li><a href="#projets">Projet</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
         </nav>
 
     </header>
 
-    <hr>
-
     <main>
 
+        <section id="hero">
+            <article>
+                <img src="img/Personnaliser0.png" alt="Photo de Jonathan Matondo">
+
+                <div class="hero-content">
+                    <h2>Bonjour, je suis Jonathan Matondo</h2>
+                    <p 
+                        class="subtitle">Étudiant en Génie Informatique • Apprenant Fullstack à Akieni Academy
+                    </p>
+
+                    <p>
+                        Passionné par le développement web, les technologies numériques et la cybersécurité. Je développe mes compétences afin de créer des applications modernes, performantes et accessibles.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#contact">Me contacter</a>
+                        <a href="https://github.com/matondojonathan" target="_blank">Mon GitHub</a>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+        
         <section id="apropos">
 
-            <h2>À propos de moi</h2>
-
-            <img
-                src="img/Personnaliser0.png"
-                alt="Photo de Jonathan Matondo"
-                width="200">
-
+            <h2>À propos</h2>
             <p>
-                Je suis Jonathan Matondo, étudiant en Génie Informatique
-                et passionné par le développement web ainsi que les
-                technologies numériques.
-            </p>
-
-            <p>
-                Mon objectif est de devenir développeur Fullstack et de
-                participer à la création d'applications web modernes,
-                performantes et utiles.
+                Je poursuis une formation en Génie Informatique tout en développant mes compétences Fullstack à Akieni Academy. J'aime apprendre, résoudre des problèmes et créer des interfaces web modernes.
             </p>
 
         </section>
 
-        <hr>
-
+        
         <section id="competences">
 
-            <h2>Mes compétences actuelles</h2>
+            <h2>Compétences</h2>
 
-            <ul>
-                <li>HTML</li>
-                <li>CSS (niveau débutant)</li>
-                <li>JavaScript (niveau débutant)</li>
-                <li>Git et GitHub</li>
-            </ul>
+            <div class="skills">
+
+                <article>
+                    <h3>HTML5</h3>
+                    <p>Structure sémantique des pages web.</p>
+                </article>
+
+                <article>
+                    <h3>CSS3</h3>
+                    <p>Mise en page, couleurs, Flexbox et Box Model.</p>
+                </article>
+
+                <article>
+                    <h3>JavaScript</h3>
+                    <p>Bases de la programmation côté client.</p>
+                </article>
+
+                <article>
+                    <h3>Git & GitHub</h3>
+                    <p>Gestion de versions et collaboration.</p>
+                </article>
+
+            </div>
 
         </section>
 
-        <hr>
+        <section id="parcours">
+            <h2>Mon parcours</h2>
+
+            <p>
+                Avant Akieni Academy, j'ai construit les bases de l'informatique et du développement web. La formation me permet aujourd'hui de réaliser des projets concrets et d'améliorer mes bonnes pratiques.
+            </p>
+        </section>
 
         <section id="objectifs">
-
-            <h2>Mes objectifs à Akieni Academy</h2>
-
+            <h2>Objectifs professionnels</h2>
             <ol>
-                <li>Maîtriser le développement Fullstack</li>
-                <li>Créer des applications web modernes</li>
-                <li>Construire un portfolio professionnel</li>
-                <li>Contribuer à des projets collaboratifs</li>
-                <li>Obtenir une opportunité dans le domaine de la Tech</li>
+                <li>Devenir Développeur Fullstack.</li>
+                <li>Créer des applications utiles.</li>
+                <li>Approfondir JavaScript, React et Node.js.</li>
+                <li>Contribuer à des projets collaboratifs.</li>
+                <li>Construire un portfolio professionnel.</li>
             </ol>
+        </section>
+
+        
+        <section id="projets">
+            <h2>Projet S3</h2>
+
+            <article>
+                <h3>Portfolio Personnel</h3>
+                <p>
+                    Ce projet met en pratique HTML5 sémantique, CSS3, le Box Model, Flexbox et les bonnes pratiques de structuration.
+                </p>
+                <p>
+                    <strong>Technologies :</strong> HTML5 • CSS3 • Git • GitHub
+                </p>
+            </article>
+
+        </section>
+
+        <section id="contact">
+
+            <h2>Contact</h2>
+            <p>
+                Téléphone : <a href="tel:+243810521567">+243 810 521 567</a>
+            </p>
+
+            <p>
+                Email : <a href="mailto:johnniumatos@gmail.com">johnniumatos@gmail.com</a>
+            </p>
+
+            <p>
+                GitHub : <a href="https://github.com/matondojonathan" target="_blank">github.com/matondojonathan</a>
+            </p>
 
         </section>
 
     </main>
 
-    <hr>
 
-    <footer id="contact">
 
-        <h2>Contact</h2>
+    <footer>
 
-        <p>
-            Téléphone :
-            <a href="tel:+243810521567">
-                +243 810 521 567
-            </a>
-        </p>
-
-        <p>
-            Email :
-            <a href="mailto:johnniumatos@gmail.com">
-                johnniumatos@gmail.com
-            </a>
-        </p>
-
-        <p>
-            GitHub :
-            <a
-                href="https://github.com/matondojonathan"
-                target="_blank"
-                rel="noopener noreferrer">
-                github.com/matondojonathan
-            </a>
-        </p>
+        <p><strong>Jonathan Matondo</strong></p>
+        <p>Junior Fullstack Developer</p>
+        <p>© 2026 Jonathan Matondo</p>
+        <p>Développé avec HTML5 & CSS3</p>
+        <p>Akieni Academy • Cohorte 2</p>
+        <p><a href="#top">↑ Retour en haut</a></p>
 
     </footer>
 

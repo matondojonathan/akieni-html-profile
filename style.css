@@ -1,0 +1,288 @@
+/* ===========================
+   Portfolio - Jonathan Matondo
+   Akieni Academy | Semaine 3
+=========================== */
+
+/* ===== RESET ===== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===== VARIABLES ===== */
+
+:root {
+    --primary-color: #2563eb;
+    --secondary-color: #1e40af;
+    --background-color: #f8fafc;
+    --card-color: #ffffff;
+    --text-color: #1f2937;
+    --text-light: #6b7280;
+    --shadow: 0 10px 25px rgba(0, 0, 0, .08);
+    --radius: 16px;
+}
+
+/* ===== GÉNÉRAL ===== */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background: var(--background-color);
+    color: var(--text-color);
+    line-height: 1.7;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+a {
+    text-decoration: none;
+}
+
+main {
+    width: 90%;
+    max-width: 1100px;
+    margin: 50px auto;
+}
+
+/* ===== HEADER ===== */
+
+body > header {
+    background: #ffffff;
+    text-align: center;
+    padding: 25px 8%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: var(--shadow);
+}
+
+body > header h1 {
+    color: var(--primary-color);
+    font-size: 2.6rem;
+    margin-bottom: 8px;
+}
+
+body > header p {
+    color: var(--text-light);
+    margin-bottom: 20px;
+}
+
+/* ===== NAVIGATION ===== */
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    list-style: none;
+}
+
+nav a {
+    color: var(--text-color);
+    font-weight: 600;
+    padding: 10px 16px;
+    border-radius: 8px;
+    transition: .3s;
+}
+
+nav a:hover {
+    background: var(--primary-color);
+    color: #ffffff;
+}
+
+/* ===== HERO ===== */
+
+#hero article {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    flex-wrap: wrap;
+    background: #ffffff;
+    padding: 40px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+.hero-content {
+    flex: 1;
+    min-width: 280px;
+}
+
+.hero-content h2 {
+    font-size: 2.5rem;
+    color: var(--primary-color);
+    margin-bottom: 15px;
+}
+
+.subtitle {
+    color: var(--secondary-color);
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    margin-bottom: 18px;
+}
+
+#hero img {
+    width: 270px;
+    height: 270px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 6px solid var(--primary-color);
+    box-shadow: var(--shadow);
+}
+
+/* ===== BOUTONS ===== */
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 25px;
+}
+
+.hero-buttons a {
+    background: var(--primary-color);
+    color: #ffffff;
+    padding: 12px 24px;
+    border-radius: 10px;
+    font-weight: 600;
+    transition: .3s;
+}
+
+.hero-buttons a:hover {
+    background: var(--secondary-color);
+    transform: translateY(-4px);
+}
+
+/* ===== SECTIONS ===== */
+
+section {
+    background: #ffffff;
+    margin: 40px 0;
+    padding: 35px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+section h2 {
+    color: var(--primary-color);
+    margin-bottom: 20px;
+}
+
+section p {
+    margin-bottom: 15px;
+}
+
+ul,
+ol {
+    margin-left: 25px;
+}
+
+li {
+    margin-bottom: 10px;
+}
+
+/* ===== COMPÉTENCES ===== */
+
+.skills {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.skills article {
+    background: var(--background-color);
+    border-left: 5px solid var(--primary-color);
+    padding: 25px;
+    border-radius: 12px;
+    transition: .3s;
+}
+
+.skills article:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow);
+}
+
+/* ===== PROJET ===== */
+
+#projets article {
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 25px;
+}
+
+#projets strong {
+    color: var(--primary-color);
+}
+
+/* ===== CONTACT ===== */
+
+#contact a {
+    color: var(--primary-color);
+    font-weight: 600;
+}
+
+#contact a:hover {
+    text-decoration: underline;
+}
+
+/* ===== FOOTER ===== */
+
+footer {
+    margin-top: 50px;
+    padding: 40px 20px;
+    background: var(--primary-color);
+    color: #ffffff;
+    text-align: center;
+}
+
+footer p {
+    margin-bottom: 10px;
+}
+
+footer a {
+    color: #ffffff;
+    font-weight: 600;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+/* ===== RESPONSIVE ===== */
+
+@media (max-width: 768px) {
+
+    body > header h1 {
+        font-size: 2rem;
+    }
+
+    #hero article {
+        justify-content: center;
+        text-align: center;
+    }
+
+    .hero-content h2 {
+        font-size: 2rem;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    section {
+        padding: 25px;
+    }
+
+}
